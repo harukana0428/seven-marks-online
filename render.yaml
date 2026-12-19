@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: seven-marks-online
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
